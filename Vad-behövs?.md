@@ -24,7 +24,6 @@
 ### Kort
 * Färg
 * Värde
-* Joker -> dra kort
 
 ### Klasser
 * Kasta kort
