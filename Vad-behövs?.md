@@ -1,4 +1,4 @@
-### Vad behövs?
+# Vad behövs?
 
 * Deck
 * Spelare
@@ -7,21 +7,21 @@
 * Liv (subklass på spelare)
 * Hand (subklass på spelare?)
 
-## Funktioner?
+# Funktioner?
 
-# Deck
+## Deck
 * Dela ut kort
 * Blandas
 
-# Spelare
+## Spelare
 * Göra skada
 * Lägga kort
 * Dra kort
 * Kasta kort om förlorat
 
-# Kort
+## Kort
 * Värden
 
-# Klasser
+## Klasser
 * Kasta kort
 * Stjäla kort
