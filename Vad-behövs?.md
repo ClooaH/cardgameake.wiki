@@ -10,29 +10,29 @@
 
 # Funktioner?
 
-## Deck
+### Deck
 * Dela ut kort
 * Blanda kort
 
-## Spelare
+### Spelare
 * Göra skada
 * Ta skada
 * Lägga kort
 * Dra kort
 * Kasta kort om förlorat
 
-## Kort
+### Kort
 * Färg
 * Värde
 * Joker -> dra kort
 
-## Klasser
+### Klasser
 * Kasta kort
 * Stjäla kort
 * Stats-ändringar
 * Mer kort i handen
 
-## Regler
+# Regler
 * 5 kort i handen.
 * Lägga minst ett nummerkort - max ett nummerkort och ett attributkort.
 * Spelaren startar med 15HP.
