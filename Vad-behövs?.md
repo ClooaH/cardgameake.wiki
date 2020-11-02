@@ -40,7 +40,7 @@
 * Klassattribut läggs på precis innan spelet startar.
 * Ett par av nummerkort ger 1,5*skada.
 
-### Kort
+### Kortspecifikationer
 * Ess -> Halvera skada tagen, avrunda nedåt. Attributkort.
 * Joker -> Dra 2, Instantkort.
 * 2or, 3or -> Heala 1, 2HP.
