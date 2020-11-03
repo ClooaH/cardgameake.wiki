@@ -4,6 +4,7 @@
 * Spelare
 * Kort
 * Klasser
+* Krigsfält
 * Liv (subklass på spelare)
 * Hand (subklass på spelare?)
 * Regler (ej klass)
@@ -30,6 +31,9 @@
 * Stjäla kort
 * Stats-ändringar
 * Mer kort i handen
+
+## Krigsfält
+* Jämföra kort
 
 # Regler
 * 5 kort i handen.
